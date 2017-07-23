@@ -1,4 +1,4 @@
-# GH-Pages:
+### GH-Pages:
 
     $ npm i -g angular-cli-ghpages
     $ ng build --prod --base-href "https://yovasx2.github.io/angular-tour-of-heroes"
